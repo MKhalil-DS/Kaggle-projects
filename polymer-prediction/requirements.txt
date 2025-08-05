@@ -1,0 +1,10 @@
+numpy
+pandas
+os
+matplotlib
+seaborn
+rdkit
+scikit-learn
+xgboost
+optuna
+joblib
